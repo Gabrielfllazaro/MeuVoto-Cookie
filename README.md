@@ -1,4 +1,4 @@
-# CookieTIme — Enquete: Melhor Clube de São Paulo
+# MeuVoto-Cookie — Enquete: Melhor Clube de São Paulo
 
 ## Sobre o projeto
 
