@@ -28,7 +28,7 @@ O projeto foi desenvolvido com foco na prática de conceitos fundamentais de des
 ## Estrutura do projeto
 
 ```text
-MeuVoto-Cookie/
+MeuVoto-Cookie-main/
 │
 ├── assets/
 │   ├── Corinthians.png
